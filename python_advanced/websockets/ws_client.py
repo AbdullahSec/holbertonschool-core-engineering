@@ -14,5 +14,6 @@ async def connect_and_send(uri: str, text: str) -> str:
 
 
 if __name__ == "__main__":
-    response = asyncio.run(connect_and_send("ws://localhost:8765", "demo"))
+    uri = "ws://localhost:8765"
+    response = asyncio.run(connect_and_send(uri, "Hello WebSocket"))
     print(response, end="")
